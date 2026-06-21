@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker Pro</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+
+    <h1>
+        <i class="fa-solid fa-wallet"></i>
+        Expense Tracker Pro
+    </h1>
+
+    <p id="currentDate"></p>
+
+    <!-- SUMMARY -->
+
+    <div class="summary">
+
+        <div class="card balance-card">
+            <h3>
+                <i class="fa-solid fa-wallet"></i>
+                Balance
+            </h3>
+            <p id="balance">₹0</p>
+        </div>
+
+        <div class="card income">
+            <h3>
+                <i class="fa-solid fa-arrow-trend-up"></i>
+                Income
+            </h3>
+            <p id="income">₹0</p>
+        </div>
+
+        <div class="card expense">
+            <h3>
+                <i class="fa-solid fa-arrow-trend-down"></i>
+                Expense
+            </h3>
+            <p id="expense">₹0</p>
+        </div>
+
+    </div>
+
+    <!-- FORM -->
+
+    <div class="form-container">
+
+        <input
+            type="text"
+            id="description"
+            placeholder="Enter Description"
+        >
+
+        <input
+            type="number"
+            id="amount"
+            placeholder="Enter Amount"
+        >
+
+        <select id="type">
+            <option value="income">Income</option>
+            <option value="expense">Expense</option>
+        </select>
+
+        <select id="category">
+            <option>Food</option>
+            <option>Travel</option>
+            <option>Shopping</option>
+            <option>Bills</option>
+            <option>Entertainment</option>
+            <option>Health</option>
+            <option>Education</option>
+            <option>Other</option>
+        </select>
+
+        <button id="addBtn">
+            <i class="fa-solid fa-plus"></i>
+            Add Transaction
+        </button>
+
+    </div>
+
+    <!-- SEARCH + FILTER -->
+
+    <div class="tools">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="🔍 Search Transaction..."
+        >
+
+        <select id="filterType">
+
+            <option value="all">
+                All Transactions
+            </option>
+
+            <option value="income">
+                Income Only
+            </option>
+
+            <option value="expense">
+                Expense Only
+            </option>
+
+        </select>
+
+    </div>
+
+    <!-- HISTORY -->
+
+    <h2>
+        <i class="fa-solid fa-clock-rotate-left"></i>
+        Transaction History
+    </h2>
+
+    <div class="action-buttons">
+
+    <button id="clearAllBtn">
+        🗑 Clear All
+    </button>
+
+    <button id="exportBtn">
+        📄 Export CSV
+    </button>
+
+</div>
+
+    <div id="emptyMessage">
+        No transactions added yet 🚀
+    </div>
+
+    <ul id="transactionList"></ul>
+
+    <!-- FOOTER -->
+
+    <div class="footer">
+        Built with ❤️ using HTML, CSS & JavaScript By Suryansh Srivastav
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
